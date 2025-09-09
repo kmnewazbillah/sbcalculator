@@ -6,7 +6,7 @@ import EmploymentCalculator from "@/components/calculators/employment-calculator
 import ExpensesCalculator from "@/components/calculators/expenses-calculator";
 import DividendCalculator from "@/components/calculators/dividend-calculator";
 import TakeHomeCalculator from "@/components/calculators/takehome-calculator";
-import ContactForm from "@/components/contact-form";
+
 import { Card, CardContent } from "@/components/ui/card";
 import { Percent, Briefcase, Receipt, ChartLine, PoundSterling } from "lucide-react";
 
@@ -98,9 +98,6 @@ export default function Home() {
             <div data-testid={`calculator-${activeCalculator}`}>
               {renderCalculator()}
             </div>
-
-            {/* Contact Form */}
-            <ContactForm />
           </CardContent>
         </Card>
       </div>
