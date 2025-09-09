@@ -1,0 +1,227 @@
+Complete Interactive Tools Strategy for S&B Accountants Website (https://sandbaccountants.co.uk)
+🎯 HIGH-PRIORITY TOOLS (Build These First)
+1. VAT Calculator & Threshold Checker
+Target Keywords: VAT calculator UK, VAT threshold 2025, VAT registration calculator
+Features:
+
+VAT liability calculator (20%, 5%, 0% rates)
+VAT threshold monitoring (£90,000 limit)
+Quarterly VAT return estimator
+VAT scheme comparison (Standard vs Flat Rate vs Cash Accounting)
+Annual VAT projection tool
+
+Why It Works:
+
+High search volume ("VAT calculator UK" - 15,000+ monthly searches)
+Essential for most UK businesses
+Regular repeat usage (quarterly VAT returns)
+
+
+2. Self-Employment vs Employment Tax Calculator
+Target Keywords: self employed vs employed calculator, IR35 calculator, contractor tax calculator
+Features:
+
+Net income comparison (employed vs self-employed)
+IR35 impact calculator
+Expense deduction benefits calculator
+Holiday/sick pay equivalent calculations
+Pension contribution comparisons
+
+Why It Works:
+
+Massive target audience (5+ million self-employed in UK)
+High-intent traffic (people making major career decisions)
+Links to IR35 and contractor services
+
+
+3. Business Expenses Tracker & Calculator
+Target Keywords: business expenses calculator UK, tax deductible expenses, expense tracker
+Features:
+
+Expense categorization tool
+Deductible vs non-deductible calculator
+Mileage calculator (45p/25p rates)
+Home office expense calculator
+Annual expense summary and tax saving calculator
+
+Why It Works:
+
+Daily use potential (ongoing expense tracking)
+Educational value (teaches allowable expenses)
+Data capture opportunity (email for results)
+
+
+4. Salary vs Dividend Calculator (Enhanced)
+Target Keywords: salary vs dividend calculator, optimal salary calculator, dividend tax calculator
+Features:
+
+Optimal salary/dividend mix finder
+Monthly vs annual dividend strategies
+Tax efficiency across different profit levels
+Employer NI savings calculator
+5-year projection tool
+
+Why It Works:
+
+High-value audience (company directors)
+Complex calculations require expertise
+Leads to incorporation and payroll services
+
+
+🔥 MEDIUM-PRIORITY TOOLS (High Impact)
+5. Property Investment Tax Calculator
+Target Keywords: buy to let tax calculator, property tax calculator UK, landlord tax calculator
+Features:
+
+Rental profit calculator
+Property allowance vs itemized expenses
+Capital gains tax on property sales
+Mortgage interest restriction calculator (Section 24)
+Portfolio tax optimization tool
+
+Why It Works:
+
+High-value clients (property investors)
+Complex tax rules (Section 24, capital gains)
+Ongoing advisory opportunities
+
+
+6. Pension Tax Relief Calculator
+Target Keywords: pension tax relief calculator, pension contribution calculator, annual allowance calculator
+Features:
+
+Annual allowance checker (£60,000 limit)
+Tapered allowance calculator for high earners
+Tax relief calculator (20%, 40%, 45%)
+Carry forward calculator (previous 3 years)
+Net cost calculator after tax relief
+
+Why It Works:
+
+Affects high earners (target demographic)
+Complex rules require professional guidance
+Links to financial planning services
+
+
+7. Capital Gains Tax Calculator
+Target Keywords: capital gains tax calculator UK, CGT calculator, capital gains allowance
+Features:
+
+CGT calculator for shares, property, business assets
+Annual exemption tracker (£3,000 for 2025-26)
+Entrepreneurs' Relief calculator
+Timing optimizer (tax year planning)
+Portfolio CGT calculator
+
+Why It Works:
+
+High-value transactions (property, business sales)
+Complex reliefs and exemptions
+One-off high-value advisory opportunities
+
+
+8. R&D Tax Credits Calculator
+Target Keywords: R&D tax credits calculator, innovation tax relief, R&D relief calculator
+Features:
+
+Qualifying expenditure calculator
+SME vs RDEC scheme comparison
+Cash credit vs corporation tax relief
+Multi-year claim calculator
+ROI calculator for R&D activities
+
+Why It Works:
+
+High-value claims (average £50,000+)
+Specialized knowledge required
+Ongoing compliance opportunities
+
+
+📊 ADVANCED TOOLS (Differentiation)
+9. Business Cash Flow Forecaster
+Target Keywords: cash flow calculator, business cash flow forecast, working capital calculator
+Features:
+
+12-month cash flow projection
+Seasonal business adjustments
+Tax payment timing integration
+Scenario planning (best/worst case)
+Break-even analysis
+
+
+10. Inheritance Tax Calculator
+Target Keywords: inheritance tax calculator UK, IHT calculator, estate planning calculator
+Features:
+
+Estate valuation tool
+IHT liability calculator
+Exemptions and reliefs calculator
+Gift planning optimizer
+Trust planning scenarios
+
+
+11. Business Valuation Calculator
+Target Keywords: business valuation calculator, company valuation tool, business worth calculator
+Features:
+
+Multiple valuation methods (P/E, asset-based, DCF)
+Industry comparison tool
+Goodwill calculator
+Exit planning scenarios
+Tax implications calculator
+
+
+12. Startup Cost & Funding Calculator
+Target Keywords: startup cost calculator, business funding calculator, startup expenses
+Features:
+
+Initial setup cost estimator
+Working capital requirements
+Funding gap calculator
+Grant and loan finder integration
+Break-even timeline calculator
+
+
+⚡ QUICK WIN TOOLS (Easy to Build)
+13. Take-Home Pay Calculator
+Target Keywords: take home pay calculator UK, net salary calculator, payroll calculator
+Features:
+
+Gross to net salary calculator
+Student loan deductions
+Pension contribution calculator
+Benefits in kind calculator
+Comparison across different salaries
+
+
+14. Mileage & Travel Expense Calculator
+Target Keywords: mileage calculator UK, business mileage rates, travel expenses calculator
+Features:
+
+HMRC mileage rates calculator (45p/25p)
+Journey planner integration
+Annual mileage tracker
+Subsistence allowance calculator
+Travel expense optimization
+
+
+15. Statutory Rates Calculator
+Target Keywords: statutory sick pay calculator, maternity pay calculator, statutory rates UK
+Features:
+
+SSP calculator
+SMP/SPP calculator
+Holiday pay calculator
+Minimum wage checker
+Employment cost calculator
+
+
+16. Company Formation Cost Calculator
+Target Keywords: company formation cost, incorporation fees, limited company setup cost
+Features:
+
+Formation fee calculator
+Ongoing compliance costs
+Registered office options
+Professional service costs comparison
+Total first-year cost estimator
