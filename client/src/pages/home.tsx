@@ -1,12 +1,9 @@
 import { useState } from "react";
-import Header from "@/components/header";
-import Footer from "@/components/footer";
 import VATCalculator from "@/components/calculators/vat-calculator";
 import EmploymentCalculator from "@/components/calculators/employment-calculator";
 import ExpensesCalculator from "@/components/calculators/expenses-calculator";
 import DividendCalculator from "@/components/calculators/dividend-calculator";
 import TakeHomeCalculator from "@/components/calculators/takehome-calculator";
-
 import { Card, CardContent } from "@/components/ui/card";
 import { Percent, Briefcase, Receipt, ChartLine, PoundSterling } from "lucide-react";
 
@@ -42,7 +39,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Header />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-primary to-secondary text-primary-foreground py-16">
@@ -101,8 +97,6 @@ export default function Home() {
           </CardContent>
         </Card>
       </div>
-
-      <Footer />
     </div>
   );
 }
